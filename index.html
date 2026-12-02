@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Deniz Kilic</title>
+<style>
+  :root {
+    --fg: #111;
+    --muted: #555;
+    --accent: #c8362a;
+    --yellow: #f3c013;
+    --blue: #1f4ea1;
+    --line: #111;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    color: var(--fg);
+    background: #f5f1e8; /* warm off-white */
+    font-size: 17px;
+    line-height: 1.65;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  /* Mondrian-inspired blocks behind the content */
+  .bg-blocks {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .bg-blocks .block {
+    position: absolute;
+    border: 4px solid var(--line);
+  }
+  .bg-blocks .red   { background: var(--accent); top: -40px; left: -40px; width: 320px; height: 240px; }
+  .bg-blocks .yellow{ background: var(--yellow); bottom: -40px; right: -40px; width: 260px; height: 200px; }
+  .bg-blocks .blue  { background: var(--blue);   bottom: 160px; left: -40px; width: 160px; height: 180px; }
+  .bg-blocks .line-h { top: 240px; left: 0; right: 0; height: 4px; background: var(--line); }
+
+  /* White "paper" card floating on top */
+  main {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    margin: 72px auto;
+    background: #ffffff;
+    border: 1px solid #e3e3e3;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.12);
+    padding: 72px 64px;
+  }
+
+  h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .role {
+    color: var(--accent);
+    font-weight: 500;
+    margin: 0 0 32px;
+  }
+  .lead {
+    font-size: 20px;
+    color: var(--muted);
+    margin: 0 0 40px;
+    max-width: 580px;
+  }
+
+  nav {
+    margin: 0 0 56px;
+    font-size: 15px;
+  }
+  nav a {
+    color: var(--fg);
+    text-decoration: none;
+    margin-right: 20px;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 2px;
+  }
+  nav a:hover { color: var(--accent); }
+
+  section { margin: 0 0 48px; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    margin: 0 0 16px;
+  }
+  p { margin: 0 0 16px; }
+
+  .item {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+  }
+  .item:last-child { border-bottom: none; }
+  .item h3 { margin: 0 0 2px; font-size: 18px; }
+  .item .when { color: var(--muted); font-size: 13px; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .item p { color: var(--muted); font-size: 15px; margin: 0; }
+  .item ul { margin: 0; padding-left: 18px; }
+  .item ul li { color: var(--muted); font-size: 15px; margin-bottom: 6px; line-height: 1.5; }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid #eee;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 760px) {
+    main { margin: 32px 16px; padding: 48px 24px; }
+    h1 { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bg-blocks" aria-hidden="true">
+  <div class="block red"></div>
+  <div class="block yellow"></div>
+  <div class="block blue"></div>
+  <div class="block line-h"></div>
+</div>
+
+<main>
+
+  <h1>Deniz Kilic</h1>
+  <p class="role">Senior Backend Engineer, ex-Team Lead</p>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="https://linkedin.com/in/artistofsoftware">LinkedIn</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>The work I enjoy the most is owning a system from start to finish. Talking to stakeholders early, writing the design, building it with the team, deploying it, and watching it run in production.</p>
+    <p>I see AI as an accelerator. In 2026, agentic software development helped me ship a stack wide upgrade and a greenfield event driven system without doubling the team.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="item">
+      <h3>Founda Health, Senior Software Engineer</h3>
+      <p class="when">Oct 2025, Present, Amsterdam</p>
+      <ul>
+        <li>Delivered the platform and event path of a greenfield event driven system for document notifications and workflow orchestration on Temporal, spanning 5+ services. Saved around 160 engineering hours with agentic software development.</li>
+        <li>Led a stack wide modernization to Tomcat 11, Jakarta EE, Java 21, and Gradle 8 end to end. Saved around 480 engineering hours vs. the original estimate.</li>
+        <li>AI Champion for engineering. Driving shared custom skills and agentic workflows. Built a RAG based integration for semantic search over historical support tickets.</li>
+        <li>Pioneered Document Driven Design, presented findings to the whole company.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Bird (ex-MessageBird), Team Lead Engineer</h3>
+      <p class="when">Jan 2023, Jun 2025, Amsterdam</p>
+      <ul>
+        <li>Hybrid role combining people management and hands on engineering. Led the team supporting a large scale SMS platform serving global carriers.</li>
+        <li>Mentored team members and fostered a collaborative, inclusive culture.</li>
+        <li>Drove high availability SLAs and SMS traffic infrastructure work with the team.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Bird (ex-MessageBird), Senior Software Engineer</h3>
+      <p class="when">Jan 2022, Jan 2023</p>
+      <ul>
+        <li>Led multi region deployment initiatives and improved automated deployment pipelines.</li>
+        <li>Added proactive monitoring and alerting in Grafana, improving incident response and SLA adherence.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Bird (ex-MessageBird), Software Engineer</h3>
+      <p class="when">Jan 2019, Jan 2022</p>
+      <ul>
+        <li>Worked on migration of the SMSC platform to Google Cloud using Java, Ansible, Terraform, and Cassandra.</li>
+        <li>Contributed to the SS7 SLO implementation (99.99% target) and presented metrics in internal tech talks.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <h3>Earlier</h3>
+      <p>Software Developer at Siemens (MindSphere, 2016, 2018) and at TÜRKTRUST (2013, 2016). Full CV available for details.</p>
+    </div>
+  </section>
+
+  <footer>
+    denizzkilic10@gmail.com &middot; <a href="https://linkedin.com/in/artistofsoftware">LinkedIn</a>
+  </footer>
+
+</main>
+
+</body>
+</html>
